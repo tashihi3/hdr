@@ -1,0 +1,128 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>SNSのためのHDRフォト｜作例ページ</title>
+<meta name="description" content="冬コミ本『SNSのためのHDRフォト』の作例を、Ultra HDR（ゲインマップJPEG）で見るためのページです。">
+<style>
+  :root{
+    --sumi:#090c11;          /* 夜明け前の黒。HDRのハイライトを際立たせるための機能色 */
+    --yoake-ao:#16283f;      /* 黒から移る深い青 */
+    --yoake-aka:#b5503c;     /* 水平線の赤。差し色はこの一点だけ */
+    --kami:#e9e4da;          /* 本文の紙色（純白ではない） */
+    --usu:#9aa3ad;           /* 補助文字 */
+    --sen:#2a3138;           /* 罫線 */
+    --shiro:#ffffff;         /* HDR比較用の純白リファレンス専用 */
+  }
+  *{box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+  body{
+    margin:0;background:var(--sumi);color:var(--kami);
+    font-family:"Helvetica Neue",Arial,"Hiragino Sans","Hiragino Kaku Gothic ProN","BIZ UDPGothic",Meiryo,"Yu Gothic Medium","Noto Sans JP",sans-serif;
+    font-size:16px;line-height:1.85;letter-spacing:.04em;
+    line-break:strict;overflow-wrap:break-word;
+    -webkit-font-smoothing:antialiased;
+  }
+  a{color:var(--kami);text-underline-offset:.25em}
+  a:focus-visible{outline:2px solid var(--yoake-aka);outline-offset:3px}
+  .wrap{max-width:44rem;margin:0 auto;padding:0 1.25rem 4rem}
+
+  /* 夜明けのグラデーション：黒→青→赤。装飾ではなく本の主題そのもの */
+  .dawn{height:38vh;min-height:13rem;
+    background:linear-gradient(to bottom,var(--sumi) 0%,var(--yoake-ao) 62%,#5a3a3a 86%,var(--yoake-aka) 100%);
+    display:flex;align-items:flex-end}
+  .dawn .wrap{padding-bottom:1.5rem;width:100%}
+  .circle{font-size:.85rem;color:var(--kami);opacity:.85;margin:0 0 .4rem}
+  h1{font-size:clamp(1.7rem,6vw,2.6rem);line-height:1.45;margin:0;font-weight:700;
+     font-feature-settings:"palt";letter-spacing:.02em}
+  .sub{margin:.6rem 0 0;color:var(--kami);opacity:.9}
+
+  section{margin-top:3rem}
+  h2{font-size:1.15rem;line-height:1.6;margin:0 0 1rem;font-feature-settings:"palt";
+     border-bottom:1px solid var(--sen);padding-bottom:.5rem}
+  p{margin:0 0 1rem}
+  .note{color:var(--usu);font-size:.92rem}
+
+  /* 純白リファレンス：読者が「白より明るい」を自分の画面で確かめる物差し */
+  .white-ref{background:var(--shiro);color:#111;border-radius:2px;
+    padding:.9rem 1rem;font-size:.92rem;line-height:1.7}
+  .white-ref strong{font-weight:700}
+
+  figure{margin:0 0 2.5rem}
+  .ph{aspect-ratio:4/5;border:1px solid var(--sen);border-radius:2px;
+    display:flex;align-items:center;justify-content:center;text-align:center;
+    color:var(--usu);font-size:.9rem;padding:1rem;
+    background:linear-gradient(to bottom,#0d1420,#1b2c42 70%,#3d2f33)}
+  .ph.wide{aspect-ratio:16/10}
+  figcaption{margin-top:.7rem;font-size:.92rem}
+  figcaption .t{font-weight:700;font-feature-settings:"palt"}
+  figcaption .m{color:var(--usu)}
+  .orig{font-size:.9rem}
+
+  ol.how{margin:0;padding-left:1.4em}
+  ol.how li{margin-bottom:.5rem}
+  footer{margin-top:4rem;border-top:1px solid var(--sen);padding-top:1.2rem;
+    color:var(--usu);font-size:.9rem}
+  @supports (word-break:auto-phrase){h1,h2{word-break:auto-phrase;text-wrap:balance}}
+  @supports (text-spacing-trim:normal){body{text-spacing-trim:normal}}
+</style>
+</head>
+<body>
+<header class="dawn">
+  <div class="wrap">
+    <p class="circle">オヒタシグミ</p>
+    <h1>SNSのためのHDRフォト</h1>
+    <p class="sub">本の作例を、Ultra HDRで見るページです。</p>
+  </div>
+</header>
+
+<main class="wrap">
+  <section aria-labelledby="about">
+    <h2 id="about">このページの写真について</h2>
+    <p>ここに並ぶ写真は Ultra HDR（ゲインマップJPEG）です。対応するスマホやブラウザでは、太陽や街灯などのハイライトが、画面の白より明るく表示されます。対応していない環境では、通常の写真（SDR）としてそのまま表示されます。</p>
+    <div class="white-ref"><strong>物差し：</strong>この枠が、あなたの画面の「白」です。作例の太陽や光がこの白より明るく見えたら、HDRで表示できています。</div>
+  </section>
+
+  <section aria-labelledby="examples">
+    <h2 id="examples">作例</h2>
+
+    <figure id="ex01">
+      <div class="ph">作例01<br>Ultra HDR JPEGを無加工で配置</div>
+      <figcaption>
+        <span class="t">作例のタイトル（本と完全一致させる）</span><br>
+        <span class="m">本の該当ページ／書き出し設定メモ（HDR Limit・色空間・サイズ）</span><br>
+        <a class="orig" href="#ex01">原寸ファイルを開く</a>
+      </figcaption>
+    </figure>
+
+    <figure id="ex02">
+      <div class="ph wide">作例02<br>横位置の作例も同じ形で並べる</div>
+      <figcaption>
+        <span class="t">作例のタイトル（本と完全一致させる）</span><br>
+        <span class="m">本の該当ページ／書き出し設定メモ（HDR Limit・色空間・サイズ）</span><br>
+        <a class="orig" href="#ex02">原寸ファイルを開く</a>
+      </figcaption>
+    </figure>
+
+    <p class="note">作例は本の順番どおりに並べ、各作例には本のページ番号を添えます。本のQRコードは、このページの該当する作例の位置へ直接飛びます。</p>
+  </section>
+
+  <section aria-labelledby="how">
+    <h2 id="how">見かた</h2>
+    <ol class="how">
+      <li>画面の明るさを上げてください。屋外の明るい場所より、少し暗い場所のほうが差が分かります。</li>
+      <li>写真をタップして、全画面で見てください。</li>
+      <li>白い枠の物差しと、太陽や街灯の明るさを見比べてください。</li>
+    </ol>
+    <p class="note">ブラウザでHDRにならない場合は、各作例の「原寸ファイルを開く」からファイルを直接開いてみてください。</p>
+  </section>
+
+  <footer>
+    <p>オヒタシグミ／<a href="https://www.instagram.com/nemu_film_/">@nemu_film_</a></p>
+    <p>訂正・追記はこのページに載せます。</p>
+  </footer>
+</main>
+</body>
+</html>
