@@ -60,6 +60,8 @@
   figcaption .t{font-weight:700;font-feature-settings:"palt"}
   figcaption .m{color:var(--usu)}
   .orig{font-size:.9rem}
+  .hdr-test-image-link{display:block}
+  .hdr-test-image{display:block;width:100%;height:auto;border:1px solid var(--sen);border-radius:2px}
 
   ol.how{margin:0;padding-left:1.4em}
   ol.how li{margin-bottom:.5rem}
@@ -83,6 +85,17 @@
     <h2 id="about">このページの写真について</h2>
     <p>ここに並ぶ写真は Ultra HDR（ゲインマップJPEG）です。対応するスマホやブラウザでは、太陽や街灯などのハイライトが、画面の白より明るく表示されます。対応していない環境では、通常の写真（SDR）としてそのまま表示されます。</p>
     <div class="white-ref"><strong>物差し：</strong>この枠が、あなたの画面の「白」です。作例の太陽や光がこの白より明るく見えたら、HDRで表示できています。</div>
+  </section>
+
+  <section id="hdr-check" aria-labelledby="hdr-check-title">
+    <h2 id="hdr-check-title">HDR表示チェック：天使のイラスト</h2>
+    <p>SDRでは女の子だけ。HDRで表示されると、翼と光輪、それに「HDR」の文字が見えます。表示できる明るさに余裕が少ないと、模様がうっすら見えることもあります。</p>
+    <figure>
+      <a class="hdr-test-image-link" href="images/HDR_Angel_Simple.jpg" aria-label="天使のイラストの原寸JPEGを開く">
+        <img class="hdr-test-image" src="images/HDR_Angel_Simple.jpg" width="1080" height="1080" alt="白い服の金髪の女の子。HDR表示では翼・光輪・HDRの文字が現れるテスト画像">
+      </a>
+      <figcaption><a class="orig" href="images/HDR_Angel_Simple.jpg">原寸ファイルを開く</a>（Ultra HDR JPEG）</figcaption>
+    </figure>
   </section>
 
   <section aria-labelledby="examples">
